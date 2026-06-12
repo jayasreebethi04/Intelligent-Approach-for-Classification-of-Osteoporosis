@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Intelligent Approach for Classification of Osteoporosis</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+  <div class="max-w-4xl mx-auto p-6">
+    <div class="bg-blue-500 text-center p-6 rounded-lg shadow-md mb-6">
+      <h1 class="text-3xl font-semibold text-gray-100">
+        Intelligent Approach for Classification of Osteoporosis
+      </h1>
+    </div>
+
+    <div class="flex justify-center space-x-4 mb-6">
+      <a href="{{ url_for('home') }}">
+        <button class="px-4 py-2 bg-blue-500 text-gray-100 font-semibold rounded-md shadow-md hover:bg-blue-600">
+          Home
+        </button>
+      </a>
+      <a href="{{ url_for('login') }}">
+        <button class="px-4 py-2 bg-green-500 text-gray-100 font-semibold rounded-md shadow-md hover:bg-green-600">
+          Login
+        </button>
+      </a>
+      <a href="{{ url_for('register') }}">
+        <button class="px-4 py-2 bg-yellow-500 text-gray-100 font-semibold rounded-md shadow-md hover:bg-yellow-600">
+          Register
+        </button>
+      </a>
+      <a href="{{ url_for('about') }}">
+        <button class="px-4 py-2 bg-gray-500 text-gray-100 font-semibold rounded-md shadow-md hover:bg-gray-600">
+          About
+        </button>
+      </a>
+    </div>
+
+    <div class="bg-gray-200 p-6 rounded-md shadow-md">
+      <h2 class="text-2xl font-semibold mb-4">Key Features</h2>
+      <ul class="list-disc ml-6 space-y-2">
+        <li>Automated and accurate osteoporosis classification</li>
+        <li>Classifies into 5 stages: Normal, Doubtful, Moderate, Mild, Severe</li>
+        <li>Leverages Convolutional Neural Networks (CNNs) for imaging diagnostics</li>
+        <li>Provides a faster, more reliable, and cost-effective solution</li>
+        <li>Helps in early intervention and personalized patient care</li>
+        <li>Web application for convenient and real-time diagnostics</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

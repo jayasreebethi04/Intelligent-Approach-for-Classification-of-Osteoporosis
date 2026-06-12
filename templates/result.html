@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Classification Result</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+  <div class="max-w-md mx-auto p-6 mt-10 bg-gray-50 shadow-md rounded-lg">
+    <h1 class="text-3xl font-semibold mb-6">
+      Classification Result
+    </h1>
+    <p class="p-4 mb-6 bg-blue-100 rounded-md shadow">
+      The uploaded X-ray is classified as:
+      <strong>{{ result }}</strong>
+    </p>
+    <a 
+      href="{{ url_for('dashboard') }}"
+      class="px-4 py-2 bg-blue-500 text-gray-100 font-semibold rounded-md shadow-md hover:bg-blue-600 transition duration-300">
+      Back to Dashboard
+    </a>
+  </div>
+</body>
+</html>
